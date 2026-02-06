@@ -1,0 +1,910 @@
+@font-face {
+    font-family: 'Barrio';
+    src: local('Barrio Regular'), local('Barrio-Regular'),
+        url('./Barrio/Barrio-Regular.woff2') format('woff2'),
+        url('./Barrio/Barrio-Regular.woff') format('woff'),
+        url('./Barrio/Barrio-Regular.ttf') format('truetype'),
+        url('./Barrio/Barrio-Regular.svg#Barrio-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BBH Sans Hegarty';
+    src: local('BBH Sans Hegarty Regular'), local('BBHSansHegarty-Regular'),
+        url('./BBHSansHegarty/BBHSansHegarty-Regular.woff2') format('woff2'),
+        url('./BBHSansHegarty/BBHSansHegarty-Regular.woff') format('woff'),
+        url('./BBHSansHegarty/BBHSansHegarty-Regular.ttf') format('truetype'),
+        url('./BBHSansHegarty/BBHSansHegarty-Regular.svg#BBHSansHegarty-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bebas Neue';
+    src: local('Bebas Neue Regular'), local('BebasNeue-Regular'),
+        url('./BebasNeue/BebasNeue-Regular.woff2') format('woff2'),
+        url('./BebasNeue/BebasNeue-Regular.woff') format('woff'),
+        url('./BebasNeue/BebasNeue-Regular.ttf') format('truetype'),
+        url('./BebasNeue/BebasNeue-Regular.svg#BebasNeue-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bitter';
+    src: local('Bitter Thin Italic'), local('Bitter-ThinItalic'),
+        url('./Bitter/Bitter-ThinItalic.woff2') format('woff2'),
+        url('./Bitter/Bitter-ThinItalic.woff') format('woff'),
+        url('./Bitter/Bitter-ThinItalic.ttf') format('truetype'),
+        url('./Bitter/Bitter-ThinItalic.svg#Bitter-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Dancing Script';
+    src: local('Dancing Script Regular'), local('DancingScript-Regular'),
+        url('./DancingScript/DancingScript-Regular.woff2') format('woff2'),
+        url('./DancingScript/DancingScript-Regular.woff') format('woff'),
+        url('./DancingScript/DancingScript-Regular.ttf') format('truetype'),
+        url('./DancingScript/DancingScript-Regular.svg#DancingScript-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Delius Unicase';
+    src: local('Delius Unicase'), local('DeliusUnicase-Regular'),
+        url('./DeliusUnicase/DeliusUnicase-Regular.woff2') format('woff2'),
+        url('./DeliusUnicase/DeliusUnicase-Regular.woff') format('woff'),
+        url('./DeliusUnicase/DeliusUnicase-Regular.ttf') format('truetype'),
+        url('./DeliusUnicase/DeliusUnicase-Regular.svg#DeliusUnicase-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Momo Signature';
+    src: local('Momo Signature Regular'), local('MomoSignature-Regular'),
+        url('./MomoSignature/MomoSignature-Regular.woff2') format('woff2'),
+        url('./MomoSignature/MomoSignature-Regular.woff') format('woff'),
+        url('./MomoSignature/MomoSignature-Regular.ttf') format('truetype'),
+        url('./MomoSignature/MomoSignature-Regular.svg#MomoSignature-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat Thin'), local('Montserrat-Thin'),
+        url('./Montserrat/Montserrat-Thin.woff2') format('woff2'),
+        url('./Montserrat/Montserrat-Thin.woff') format('woff'),
+        url('./Montserrat/Montserrat-Thin.ttf') format('truetype'),
+        url('./Montserrat/Montserrat-Thin.svg#Montserrat-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: local('Playfair Display Regular'), local('PlayfairDisplay-Regular'),
+        url('./PlayfairDisplay/PlayfairDisplay-Regular.woff2') format('woff2'),
+        url('./PlayfairDisplay/PlayfairDisplay-Regular.woff') format('woff'),
+        url('./PlayfairDisplay/PlayfairDisplay-Regular.ttf') format('truetype'),
+        url('./PlayfairDisplay/PlayfairDisplay-Regular.svg#PlayfairDisplay-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: local('Roboto Regular'), local('Roboto-Regular'),
+        url('./Roboto/Roboto-Regular.woff2') format('woff2'),
+        url('./Roboto/Roboto-Regular.woff') format('woff'),
+        url('./Roboto/Roboto-Regular.ttf') format('truetype'),
+        url('./Roboto/Roboto-Regular.svg#Roboto-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src: local('Rubik Light'), local('Rubik-Light'),
+        url('./Rubik/Rubik-Light.woff2') format('woff2'),
+        url('./Rubik/Rubik-Light.woff') format('woff'),
+        url('./Rubik/Rubik-Light.ttf') format('truetype'),
+        url('./Rubik/Rubik-Light.svg#Rubik-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sora';
+    src: local('Sora Regular'), local('Sora-Regular'),
+        url('./Sora/Sora-Regular.woff2') format('woff2'),
+        url('./Sora/Sora-Regular.woff') format('woff'),
+        url('./Sora/Sora-Regular.ttf') format('truetype'),
+        url('./Sora/Sora-Regular.svg#Sora-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Stack Sans Text';
+    src: local('Stack Sans Text ExtraLight'), local('StackSansText-ExtraLight'),
+        url('./StackSansText/StackSansText-ExtraLight.woff2') format('woff2'),
+        url('./StackSansText/StackSansText-ExtraLight.woff') format('woff'),
+        url('./StackSansText/StackSansText-ExtraLight.ttf') format('truetype'),
+        url('./StackSansText/StackSansText-ExtraLight.svg#StackSansText-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Alumni Sans Pinstripe';
+    src: local('Alumni Sans Pinstripe Regular'), local('AlumniSansPinstripe-Regular'),
+        url('./AlumniSansPinstripe/AlumniSansPinstripe-Regular.woff2') format('woff2'),
+        url('./AlumniSansPinstripe/AlumniSansPinstripe-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Caesar Dressing';
+    src: local('Caesar Dressing'), local('CaesarDressing'),
+        url('./CaesarDressing/CaesarDressing.woff2') format('woff2'),
+        url('./CaesarDressing/CaesarDressing.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cal Sans';
+    src: local('Cal Sans Regular'), local('CalSans-Regular'),
+        url('./CalSans-Regular/CalSans-Regular.woff2') format('woff2'),
+        url('./CalSans-Regular/CalSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Delius';
+    src: local('Delius-Regular'),
+        url('./Delius/Delius-Regular.woff2') format('woff2'),
+        url('./Delius/Delius-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fascinate';
+    src: local('Fascinate'), local('Fascinate-Regular'),
+        url('./Fascinate/Fascinate-Regular.woff2') format('woff2'),
+        url('./Fascinate/Fascinate-Regular.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kablammo';
+    src: local('Kablammo Regular'), local('Kablammo-Regular'),
+        url('./Kablammo/Kablammo-Regular.woff2') format('woff2'),
+        url('./Kablammo/Kablammo-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Knewave';
+    src: local('Knewave'), local('Knewave-Regular'),
+        url('./Knewave/Knewave-Regular.woff2') format('woff2'),
+        url('./Knewave/Knewave-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Lexend Exa';
+    src: local('Lexend Exa Regular'), local('LexendExa-Regular'),
+        url('./LexendExa/LexendExa-Regular.woff2') format('woff2'),
+        url('./LexendExa/LexendExa-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Limelight';
+    src: local('Limelight Regular'), local('Limelight-Regular'),
+        url('./Limelight/Limelight-Regular.woff2') format('woff2'),
+        url('./Limelight/Limelight-Regular.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Macondo';
+    src: local('Macondo'), local('Macondo-Regular'),
+        url('./Macondo/Macondo-Regular.woff2') format('woff2'),
+        url('./Macondo/Macondo-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mystery Quest';
+    src: local('Mystery Quest'), local('MysteryQuest'),
+        url('./MysteryQuest/MysteryQuest.woff2') format('woff2'),
+        url('./MysteryQuest/MysteryQuest.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oi';
+    src: local('Oi Regular'), local('Oi-Regular'),
+        url('./Oi/Oi-Regular.woff2') format('woff2'),
+        url('./Oi/Oi-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pacifico';
+    src: local('Pacifico Regular'), local('Pacifico-Regular'),
+        url('./Pacifico/Pacifico-Regular.woff2') format('woff2'),
+        url('./Pacifico/Pacifico-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quintessential';
+    src: local('Quintessential'), local('Quintessential-Regular'),
+        url('./Quinessential/Quintessential-Regular.woff2') format('woff2'),
+        url('./Quinessential/Quintessential-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rock3D';
+    src: local('Rock 3D Regular'), local('Rock3D-Regular'),
+        url('./Rock3D/Rock3D-Regular.woff2') format('woff2'),
+        url('./Rock3D/Rock3D-Regular.woff') format('woff'),
+        url('./Rock3D/Rock3D-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'TikTok Sans';
+    src: local('TikTok Sans Light'), local('TikTokSans-Light'),
+        url('./TikTokSans/TikTokSans-Light.woff2') format('woff2'),
+        url('./TikTokSans/TikTokSans-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Tinos';
+    src: local('Tinos Regular'), local('Tinos-Regular'),
+        url('./Tinos/Tinos-Regular.woff2') format('woff2'),
+        url('./Tinos/Tinos-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'UnifrakturMaguntia';
+    src: local('UnifrakturMaguntia'),
+        url('./UnifrakturMaguntia/UnifrakturMaguntia.woff2') format('woff2'),
+        url('./UnifrakturMaguntia/UnifrakturMaguntia.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Yellowtail';
+    src: local('Yellowtail Regular'), local('Yellowtail-Regular'),
+        url('./Yellowtail/Yellowtail-Regular.woff2') format('woff2'),
+        url('./Yellowtail/Yellowtail-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Zalando Sans Expanded';
+    src: local('Zalando Sans Expanded Regular'), local('ZalandoSansExpanded-Regular'),
+        url('./ZalandoSansExpanded/ZalandoSansExpanded-Regular.woff2') format('woff2'),
+        url('./ZalandoSansExpanded/ZalandoSansExpanded-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Audiowide';
+    src: local('Audiowide Regular'), local('Audiowide-Regular'),
+        url('./Audiowide/Audiowide-Regular.woff2') format('woff2'),
+        url('./Audiowide/Audiowide-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Black Ops One';
+    src: local('Black Ops One Regular'), local('BlackOpsOne-Regular'),
+        url('./BlackOpsOne/BlackOpsOne-Regular.woff2') format('woff2'),
+        url('./BlackOpsOne/BlackOpsOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Flavors';
+    src: local('Flavors Regular'), local('Flavors-Regular'),
+        url('./Flavors/Flavors-Regular.woff2') format('woff2'),
+        url('./Flavors/Flavors-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Freckle Face';
+    src: local('Freckle Face'), local('FreckleFace-Regular'),
+        url('./FreckleFace/FreckleFace-Regular.woff2') format('woff2'),
+        url('./FreckleFace/FreckleFace-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Geo';
+    src: local('Geo'), local('Geo-Regular'),
+        url('./Geo/Geo-Regular.woff2') format('woff2'),
+        url('./Geo/Geo-Regular.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Grape Nuts';
+    src: local('Grape Nuts Regular'), local('GrapeNuts-Regular'),
+        url('./GrapeNuts/GrapeNuts-Regular.woff2') format('woff2'),
+        url('./GrapeNuts/GrapeNuts-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Grenze Gotisch';
+    src: local('Grenze Gotisch Regular'), local('GrenzeGotisch-Regular'),
+        url('./GrenzeGotisch/GrenzeGotisch-Regular.woff2') format('woff2'),
+        url('./GrenzeGotisch/GrenzeGotisch-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Henny Penny';
+    src: local('Henny Penny'), local('HennyPenny-Regular'),
+        url('./HennyPenny/HennyPenny-Regular.woff2') format('woff2'),
+        url('./HennyPenny/HennyPenny-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Honk';
+    src: local('Honk Regular'), local('Honk-Regular'),
+        url('./Honk/Honk-Regular.woff2') format('woff2'),
+        url('./Honk/Honk-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Kalnia Glaze';
+    src: local('Kalnia Glaze Thin'), local('KalniaGlaze-Thin'),
+        url('./KalniaGlaze/KalniaGlaze-Thin.woff2') format('woff2'),
+        url('./KalniaGlaze/KalniaGlaze-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mountains of Christmas';
+    src: local('Mountains of Christmas Regular'), local('MountainsofChristmas-Regular'),
+        url('./MountainsofChristmas/MountainsofChristmas-Regular.woff2') format('woff2'),
+        url('./MountainsofChristmas/MountainsofChristmas-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik Moonrocks';
+    src: local('Rubik Moonrocks Regular'), local('RubikMoonrocks-Regular'),
+        url('./RubikMoonrocks/RubikMoonrocks-Regular.woff2') format('woff2'),
+        url('./RubikMoonrocks/RubikMoonrocks-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Shadows Into';
+    src: local('Shadows Into Light'), local('ShadowsIntoLight'),
+        url('./ShadowsInto/ShadowsIntoLight.woff2') format('woff2'),
+        url('./ShadowsInto/ShadowsIntoLight.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sigmar One';
+    src: local('Sigmar One Regular'), local('SigmarOne-Regular'),
+        url('./SigmarOne/SigmarOne-Regular.woff2') format('woff2'),
+        url('./SigmarOne/SigmarOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Story Script';
+    src: local('Story Script Regular'), local('StoryScript-Regular'),
+        url('./StoryScript/StoryScript-Regular.woff2') format('woff2'),
+        url('./StoryScript/StoryScript-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Tourney';
+    src: local('Tourney Thin'), local('Tourney-Thin'),
+        url('./Tourney/Tourney-Thin.woff2') format('woff2'),
+        url('./Tourney/Tourney-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Trade Winds';
+    src: local('Trade Winds'), local('TradeWinds'),
+        url('./TradeWinds/TradeWinds.woff2') format('woff2'),
+        url('./TradeWinds/TradeWinds.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Wallpoet';
+    src: local('Wallpoet'),
+        url('./Wallpoet/Wallpoet.woff2') format('woff2'),
+        url('./Wallpoet/Wallpoet.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Walter Turncoat';
+    src: local('Walter Turncoat Regular'), local('WalterTurncoat-Regular'),
+        url('./WalterTurncoat/WalterTurncoat-Regular.woff2') format('woff2'),
+        url('./WalterTurncoat/WalterTurncoat-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Akaya Kanadaka';
+    src: local('Akaya Kanadaka Regular'), local('AkayaKanadaka-Regular'),
+        url('./AkayaKanadaka/AkayaKanadaka-Regular.woff2') format('woff2'),
+        url('./AkayaKanadaka/AkayaKanadaka-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Aubrey';
+    src: local('Aubrey Regular'), local('Aubrey-Regular'),
+        url('./Aubrey/Aubrey-Regular.woff2') format('woff2'),
+        url('./Aubrey/Aubrey-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Carter One';
+    src: local('Carter One'), local('CarterOne'),
+        url('./CarterOne/CarterOne.woff2') format('woff2'),
+        url('./CarterOne/CarterOne.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Chewy';
+    src: local('Chewy Regular'), local('Chewy-Regular'),
+        url('./Chewy/Chewy-Regular.woff2') format('woff2'),
+        url('./Chewy/Chewy-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Combo';
+    src: local('Combo'), local('Combo-Regular'),
+        url('./Combo/Combo-Regular.woff2') format('woff2'),
+        url('./Combo/Combo-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Courgette';
+    src: local('Courgette Regular'), local('Courgette-Regular'),
+        url('./Courgette/Courgette-Regular.woff2') format('woff2'),
+        url('./Courgette/Courgette-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DynaPuff';
+    src: local('DynaPuff Regular'), local('DynaPuff-Regular'),
+        url('./DynaPuff/DynaPuff-Regular.woff2') format('woff2'),
+        url('./DynaPuff/DynaPuff-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Just Me Again Down Here';
+    src: local('Just Me Again Down Here'), local('JustMeAgainDownHere'),
+        url('./JustMeAgainDownHere/JustMeAgainDownHere.woff2') format('woff2'),
+        url('./JustMeAgainDownHere/JustMeAgainDownHere.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Mansalva';
+    src: local('Mansalva Regular'), local('Mansalva-Regular'),
+        url('./Mansalva/Mansalva-Regular.woff2') format('woff2'),
+        url('./Mansalva/Mansalva-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Merienda';
+    src: local('Merienda Regular'), local('Merienda-Regular'),
+        url('./Merienda/Merienda-Regular.woff2') format('woff2'),
+        url('./Merienda/Merienda-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Miltonian';
+    src: local('Miltonian'), local('Miltonian-Regular'),
+        url('./Miltonian/Miltonian-Regular.woff2') format('woff2'),
+        url('./Miltonian/Miltonian-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Monoton';
+    src: local('Monoton'), local('Monoton-Regular'),
+        url('./Monoton/Monoton-Regular.woff2') format('woff2'),
+        url('./Monoton/Monoton-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nova Square';
+    src: local('Nova Square'), local('NovaSquare'),
+        url('./NovaSquare/NovaSquare.woff2') format('woff2'),
+        url('./NovaSquare/NovaSquare.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Oregano';
+    src: local('Oregano'), local('Oregano-Regular'),
+        url('./Oregano/Oregano-Regular.woff2') format('woff2'),
+        url('./Oregano/Oregano-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Protest Revolution';
+    src: local('Protest Revolution Regular'), local('ProtestRevolution-Regular'),
+        url('./ProtestRevolution/ProtestRevolution-Regular.woff2') format('woff2'),
+        url('./ProtestRevolution/ProtestRevolution-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rock Salt';
+    src: local('Rock Salt Regular'), local('RockSalt-Regular'),
+        url('./RockSalt/RockSalt-Regular.woff2') format('woff2'),
+        url('./RockSalt/RockSalt-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sedgwick Ave Display';
+    src: local('Sedgwick Ave Display Regular'), local('SedgwickAveDisplay-Regular'),
+        url('./SedgwickAveDisplay/SedgwickAveDisplay-Regular.woff2') format('woff2'),
+        url('./SedgwickAveDisplay/SedgwickAveDisplay-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Snowburst One';
+    src: local('Snowburst One'), local('SnowburstOne-Regular'),
+        url('./SnowburstOne/SnowburstOne-Regular.woff2') format('woff2'),
+        url('./SnowburstOne/SnowburstOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Turret Road';
+    src: local('Turret Road Regular'), local('TurretRoad-Regular'),
+        url('./TurretRoad/TurretRoad-Regular.woff2') format('woff2'),
+        url('./TurretRoad/TurretRoad-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'VT323';
+    src: local('VT323 Regular'), local('VT323-Regular'),
+        url('./VT323/VT323-Regular.woff2') format('woff2'),
+        url('./VT323/VT323-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Arbutus';
+    src: local('Arbutus Regular'), local('Arbutus-Regular'),
+        url('./Arbutus/Arbutus-Regular.woff2') format('woff2'),
+        url('./Arbutus/Arbutus-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Averia Libre';
+    src: local('Averia Libre Regular'), local('AveriaLibre-Regular'),
+        url('./AveriaLibre/AveriaLibre-Regular.woff2') format('woff2'),
+        url('./AveriaLibre/AveriaLibre-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cinzel Decorative';
+    src: local('Cinzel Decorative Regular'), local('CinzelDecorative-Regular'),
+        url('./CinzelDecorative/CinzelDecorative-Regular.woff2') format('woff2'),
+        url('./CinzelDecorative/CinzelDecorative-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Jacques Francois Shadow';
+    src: local('Jacques Francois Shadow'), local('JacquesFrancoisShadow-Regular'),
+        url('./JacquesFrancoisShadow/JacquesFrancoisShadow-Regular.woff2') format('woff2'),
+        url('./JacquesFrancoisShadow/JacquesFrancoisShadow-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Londrina Shadow';
+    src: local('Londrina Shadow Regular'), local('LondrinaShadow-Regular'),
+        url('./LondrinaShadow/LondrinaShadow-Regular.woff2') format('woff2'),
+        url('./LondrinaShadow/LondrinaShadow-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Metamorphous';
+    src: local('Metamorphous'),
+        url('./Metamorphous/Metamorphous.woff2') format('woff2'),
+        url('./Metamorphous/Metamorphous.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Monofett';
+    src: local('Monofett Regular'), local('Monofett-Regular'),
+        url('./Monofett/Monofett-Regular.woff2') format('woff2'),
+        url('./Monofett/Monofett-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rye';
+    src: local('Rye Regular'), local('Rye-Regular'),
+        url('./Rye/Rye-Regular.woff2') format('woff2'),
+        url('./Rye/Rye-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sofia';
+    src: local('Sofia'), local('Sofia-Regular'),
+        url('./Sofia/Sofia-Regular.woff2') format('woff2'),
+        url('./Sofia/Sofia-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Almendra';
+    src: local('Almendra Regular'), local('Almendra-Regular'),
+        url('./Almendra/Almendra-Regular.woff2') format('woff2'),
+        url('./Almendra/Almendra-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Barriecito';
+    src: local('Barriecito Regular'), local('Barriecito-Regular'),
+        url('./Barriecito/Barriecito-Regular.woff2') format('woff2'),
+        url('./Barriecito/Barriecito-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Emilys Candy';
+    src: local('Emilys Candy'), local('EmilysCandy-Regular'),
+        url('./EmilysCandy/EmilysCandy-Regular.woff2') format('woff2'),
+        url('./EmilysCandy/EmilysCandy-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ovo';
+    src: local('Ovo'),
+        url('./Ovo/Ovo.woff2') format('woff2'),
+        url('./Ovo/Ovo.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poiret One';
+    src: local('Poiret One'), local('PoiretOne-Regular'),
+        url('./PoiretOne/PoiretOne-Regular.woff2') format('woff2'),
+        url('./PoiretOne/PoiretOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Sour Gummy';
+    src: local('Sour Gummy Black'), local('SourGummy-Black'),
+        url('./SourGummy/SourGummy-Black.woff2') format('woff2'),
+        url('./SourGummy/SourGummy-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Special Elite';
+    src: local('Special Elite Regular'), local('SpecialElite-Regular'),
+        url('./SpecialElite/SpecialElite-Regular.woff2') format('woff2'),
+        url('./SpecialElite/SpecialElite-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
